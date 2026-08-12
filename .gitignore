@@ -1,0 +1,11 @@
+# Secrets: AWS keys, database password, JWT signing secret.
+.env
+.env.*
+!.env.example
+
+# Build artifacts
+/bin/
+*.exe
+
+# macOS
+.DS_Store
